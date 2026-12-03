@@ -1,0 +1,3 @@
+-keep class rikka.shizuku.** { *; }
+-keep class com.mobile.controller.** { *; }
+-dontwarn rikka.shizuku.**
